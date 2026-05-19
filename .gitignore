@@ -1,0 +1,18 @@
+# External cloned repos (clone separately)
+CAA/
+Drawing-Robot-with-OpenManipulator-X/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
